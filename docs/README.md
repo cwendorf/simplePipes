@@ -15,5 +15,5 @@ The package provides forward and backward versions of basic, tee, wye, expositio
 
 ### Resources
 
-- [Reference](./man/README.md): Documentation for all exported pipe operators, including usage, arguments, and return values.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use the package.
+- [Reference](./reference/README.md): Documentation for all exported pipe operators, including usage, arguments, and return values.
+- [Articles](./articles/README.md): Examples demonstrating how to use the package.

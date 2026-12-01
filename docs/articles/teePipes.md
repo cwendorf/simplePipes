@@ -38,7 +38,7 @@ the `variable`.
 plot(variable)
 ```
 
-![](../figures/Standard-Plot-1.png)<!-- -->
+![](./figures/Standard-Tee-Plot-1.png)<!-- -->
 
 ``` r
 mean(variable)
@@ -61,7 +61,7 @@ manipulation is needed. See the implementation of through pipes.)
 variable |> (\(x) { plot(x); x } )() |> mean()
 ```
 
-![](../figures/unnamed-chunk-5-1.png)<!-- -->
+![](./figures/Native-Tee-Plot-1.png)<!-- -->
 
     ## [1] 6.833333
 
