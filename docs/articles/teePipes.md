@@ -38,7 +38,7 @@ the `variable`.
 plot(variable)
 ```
 
-![](./figures/Standard-Tee-Plot-1.png)<!-- -->
+![Standard R Syntax](./figures/Standard-Tee-Plot-1.png)<!-- -->
 
 ``` r
 mean(variable)
@@ -61,7 +61,7 @@ manipulation is needed. See the implementation of through pipes.)
 variable |> (\(x) { plot(x); x } )() |> mean()
 ```
 
-![](./figures/Native-Tee-Plot-1.png)<!-- -->
+![Native Pipe](./figures/Native-Tee-Plot-1.png)<!-- -->
 
     ## [1] 6.833333
 
@@ -74,7 +74,7 @@ Using the forward tee pipe (and chaining in a basic pipe), identify the
 variable %T>% plot %>% mean
 ```
 
-![](../figures/Forward-Tee-Plot-1.png)<!-- -->
+![Forward Tee Pipe](../figures/Forward-Tee-Plot-1.png)<!-- -->
 
     ## [1] 6.833333
 
@@ -87,6 +87,6 @@ Using the backward tee pipe (and chaining in a basic pipe), `plot` the
 plot %<T% variable %>% mean
 ```
 
-![](../figures/Backward-Tee-Plot-1.png)<!-- -->
+![Backward Tee Pipe](../figures/Backward-Tee-Plot-1.png)<!-- -->
 
     ## [1] 6.833333
