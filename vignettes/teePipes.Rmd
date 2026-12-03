@@ -52,7 +52,7 @@ c(1, 2, 6, 8, 9, 15) -> variable
 
 In standard R syntax, `plot` the `variable` and then get the `mean` of the `variable`.
 
-```{r,Standard-Tee-Plot, fig.alt="Standard R Syntax"}
+```{r,Standard-Tee-Plot}
 plot(variable)
 mean(variable)
 ```
@@ -63,7 +63,7 @@ After version 4.1, R includes a native forward pipe and shorthand syntax for ano
 
 Here, the anonymous function is used to create a placeholder (`x`) and then to `plot` the `variable` and then get the `mean` of the `variable`. (For functions that print output rather than plot, additional manipulation is needed. See the implementation of through pipes.)
 
-```{r,Native-Tee-Plot, fig.alt="Native Pipe"}
+```{r,Native-Tee-Plot}
 variable |> (\(x) { plot(x); x } )() |> mean()
 ```
 
@@ -71,7 +71,7 @@ variable |> (\(x) { plot(x); x } )() |> mean()
 
 Using the forward tee pipe (and chaining in a basic pipe), identify the `variable` and then `plot` it and get its `mean`.
 
-```{r,Forward-Tee-Plot, fig.alt="Forward Tee Pipe"}
+```{r,Forward-Tee-Plot}
 variable %T>% plot %>% mean
 ```
 
@@ -79,6 +79,6 @@ variable %T>% plot %>% mean
 
 Using the backward tee pipe (and chaining in a basic pipe), `plot` the `variable` and then get its `mean`.
 
-```{r,Backward-Tee-Plot, fig.alt="Backward Tee Pipe"}
+```{r,Backward-Tee-Plot}
 plot %<T% variable %>% mean
 ```
