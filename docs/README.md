@@ -2,10 +2,6 @@
 
 ## A Collection of Pipe Operators
 
-[![Minimal R Version](https://img.shields.io/badge/R%3E%3D-3.6.2-blue?style=for-the-badge)](https://cran.r-project.org/)
-[![GitHub Release](https://img.shields.io/github/v/release/cwendorf/simplePipes?style=for-the-badge)](https://github.com/cwendorf/simplePipes/releases/latest)
-[![Project Status](https://img.shields.io/badge/Status-Inactive-orange?style=for-the-badge)](https://www.repostatus.org/#inactive)
-
 ### Overview
 
 `simplePipes` is a small R package that implements a variety of simple pipe operators. It has less error checking than major R packages (like `magrittr` or `dplyr`) but contains more varieties -- both forward and backward versions of basic, tee, wye, exposition, compound assignment, and dot pipes -- and introduces the concept of through pipes. It also implements syntax that is simpler than the R native forward pipe.
@@ -25,13 +21,6 @@ If you prefer not to install the package, you can load the current functions dir
 ```r
 source("https://raw.githubusercontent.com/cwendorf/simplePipes/main/source-simplePipes.R")
 ```
-
-### Usage
-
-This package includes the following documentation:
-
-- [Reference](./reference/README.md): Documentation for all exported pipe operators, including usage, arguments, and return values.
-- [Articles](./articles/README.md): Examples demonstrating how to use the package.
 
 ### Citation
 
