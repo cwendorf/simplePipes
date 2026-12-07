@@ -30,7 +30,6 @@ source("https://raw.githubusercontent.com/cwendorf/simplePipes/main/source-simpl
 
 This package includes the following documentation:
 
-- [Introduction](./docs/README.md): Overview of the package and links to all resources.
 - [Reference](./docs/reference/README.md): Documentation for all exported pipe operators, including usage, arguments, and return values.
 - [Articles](./docs/articles/README.md): Examples demonstrating how to use the package.
 
